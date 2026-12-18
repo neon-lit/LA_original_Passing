@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		D8B8A691304E4AEC00250436 /* LA_original_Passing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LA_original_Passing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8B8A691304E4AEC00250436 /* PASSING.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PASSING.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		D8B8A692304E4AEC00250436 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D8B8A691304E4AEC00250436 /* LA_original_Passing.app */,
+				D8B8A691304E4AEC00250436 /* PASSING.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		D8B8A690304E4AEC00250436 /* LA_original_Passing */ = {
+		D8B8A690304E4AEC00250436 /* PASSING */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D8B8A69C304E4AED00250436 /* Build configuration list for PBXNativeTarget "LA_original_Passing" */;
+			buildConfigurationList = D8B8A69C304E4AED00250436 /* Build configuration list for PBXNativeTarget "PASSING" */;
 			buildPhases = (
 				D8B8A68D304E4AEC00250436 /* Sources */,
 				D8B8A68E304E4AEC00250436 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				D8B8A693304E4AEC00250436 /* LA_original_Passing */,
 			);
-			name = LA_original_Passing;
+			name = PASSING;
 			packageProductDependencies = (
 			);
 			productName = LA_original_Passing;
-			productReference = D8B8A691304E4AEC00250436 /* LA_original_Passing.app */;
+			productReference = D8B8A691304E4AEC00250436 /* PASSING.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -101,7 +101,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D8B8A690304E4AEC00250436 /* LA_original_Passing */,
+				D8B8A690304E4AEC00250436 /* PASSING */,
 			);
 		};
 /* End PBXProject section */
@@ -254,7 +254,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = QAV3454LKM;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -269,7 +269,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = app.taira.komugi.Passing;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SPOTIFY_CLIENT_ID = 3f12847d727b433583258d5ae3b2ccaf;
@@ -293,7 +293,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 4;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_TEAM = QAV3454LKM;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -308,7 +308,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = app.taira.komugi.Passing;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SPOTIFY_CLIENT_ID = 3f12847d727b433583258d5ae3b2ccaf;
@@ -338,7 +338,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D8B8A69C304E4AED00250436 /* Build configuration list for PBXNativeTarget "LA_original_Passing" */ = {
+		D8B8A69C304E4AED00250436 /* Build configuration list for PBXNativeTarget "PASSING" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D8B8A69D304E4AED00250436 /* Debug */,
